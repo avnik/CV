@@ -1,0 +1,293 @@
+%%%%%%%%%%%%%%%%%
+% This is an sample CV template created using altacv.cls
+% (v1.6.5, 3 Nov 2022) written by LianTze Lim (liantze@gmail.com), based on the
+% CV created by BusinessInsider at http://www.businessinsider.my/a-sample-resume-for-marissa-mayer-2016-7/?r=US&IR=T
+%
+%% It may be distributed and/or modified under the
+%% conditions of the LaTeX Project Public License, either version 1.3
+%% of this license or (at your option) any later version.
+%% The latest version of this license is in
+%%    http://www.latex-project.org/lppl.txt
+%% and version 1.3 or later is part of all distributions of LaTeX
+%% version 2003/12/01 or later.
+%%%%%%%%%%%%%%%%
+
+%% Use the "normalphoto" option if you want a normal photo instead of cropped to a circle
+% \documentclass[10pt,a4paper,normalphoto]{altacv}
+
+\documentclass[10pt,a4paper,ragged2e,withhyper]{altacv}
+
+%% AltaCV uses the fontawesome5 package.
+%% See http://texdoc.net/pkg/fontawesome5 for full list of symbols.
+
+% Change the page layout if you need to
+\geometry{left=1.25cm,right=1.25cm,top=1.5cm,bottom=1.5cm,columnsep=1.2cm}
+
+% The paracol package lets you typeset columns of text in parallel
+\usepackage{paracol}
+
+% Change the font if you want to, depending on whether
+% you're using pdflatex or xelatex/lualatex
+\ifxetexorluatex
+  % If using xelatex or lualatex:
+  \setmainfont{Roboto Slab}
+\else
+  % If using pdflatex:
+  % If using pdflatex:
+  \usepackage[rm]{roboto}
+  \usepackage[defaultsans]{roboto}
+  %\usepackage[defaultsans]{lato}
+\fi
+
+% Change the colours if you want to
+\definecolor{VividPurple}{HTML}{3E0097}
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+% \colorlet{name}{black}
+% \colorlet{tagline}{PastelRed}
+\colorlet{heading}{VividPurple}
+\colorlet{headingrule}{VividPurple}
+% \colorlet{subheading}{PastelRed}
+\colorlet{accent}{VividPurple}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+% Change some fonts, if necessary
+% \renewcommand{\namefont}{\Huge\rmfamily\bfseries}
+% \renewcommand{\personalinfofont}{\footnotesize}
+% \renewcommand{\cvsectionfont}{\LARGE\rmfamily\bfseries}
+% \renewcommand{\cvsubsectionfont}{\large\bfseries}
+
+% Change the bullets for itemize and rating marker
+% for \cvskill if you want to
+\renewcommand{\itemmarker}{{\small\textbullet}}
+\renewcommand{\ratingmarker}{\faCircle}
+\newcommand{\tinyskip}{\smallskip}
+%% Use (and optionally edit if necessary) this .cfg if you
+%% want to use an author-year reference style like APA(6)
+%% for your publication list
+% \input{pubs-authoryear.cfg}
+
+%% Use (and optionally edit if necessary) this .cfg if you
+%% want an originally numerical reference style like IEEE
+%% for your publication list
+%%\input{pubs-num.cfg}
+
+%% sample.bib contains your publications
+%%\addbibresource{sample.bib}
+
+\begin{document}
+\name{Alexander V. Nikolaev}
+\tagline{Software engineer \& FP enthusiast}
+% Cropped to square from https://en.wikipedia.org/wiki/Marissa_Mayer#/media/File:Marissa_Mayer_May_2014_(cropped).jpg, CC-BY 2.0
+%% You can add multiple photos on the left or right
+%\photoR{2.5cm}{avn_glass_cv}
+% \photoL{2cm}{Yacht_High,Suitcase_High}
+\personalinfo{%
+  % Not all of these are required!
+  % You can add your own with \printinfo{symbol}{detail}
+  \email{avnick@gmail.com}
+  \phone{+37065015074}
+%  \mailaddress{Address, Street, 00000 County}
+  \location{Vilnius, Lithuania}
+  \linkedin{avnik}
+  \github{github.com/avnik} % I'm just making this up though.
+%   \orcid{0000-0000-0000-0000} % Obviously making this up too.
+  %% You can add your own arbitrary detail with
+  %% \printinfo{symbol}{detail}[optional hyperlink prefix]
+  % \printinfo{\faPaw}{Hey ho!}
+  %% Or you can declare your own field with
+  %% \NewInfoFiled{fieldname}{symbol}[optional hyperlink prefix] and use it:
+  % \NewInfoField{gitlab}{\faGitlab}[https://gitlab.com/]
+  % \gitlab{your_id}
+	%%
+  %% For services and platforms like Mastodon where there isn't a
+  %% straightforward relation between the user ID/nickname and the hyperlink,
+  %% you can use \printinfo directly e.g.
+  % \printinfo{\faMastodon}{@username@instace}[https://instance.url/@username]
+  %% But if you absolutely want to create new dedicated info fields for
+  %% such platforms, then use \NewInfoField* with a star:
+  % \NewInfoField*{mastodon}{\faMastodon}
+  %% then you can use \mastodon, with TWO arguments where the 2nd argument is
+  %% the full hyperlink.
+  % \mastodon{@username@instance}{https://instance.url/@username}
+}
+
+\makecvheader
+
+%% Depending on your tastes, you may want to make fonts of itemize environments slightly smaller
+%\AtBeginEnvironment{itemize}{\small}
+
+%% Set the left/right column width ratio to 6:4.
+\columnratio{0.6}
+
+% Start a 2-column paracol. Both the left and right columns will automatically
+% break across pages if things get too long.
+\begin{paracol}{2}
+\cvsection{Relevant skills}
+
+\begin{itemize}
+\item 3 year of commercial experience in Rust, development of network services and agents.
+\item 3 year of commercial experience in Haskell, development of compilers, parsers, serializers.
+\item Modern Haskell-based web stacks (Servant, Yesod, WAI), interaction with RDBMS (beam, opaleye).
+\item Development of GHC compiler plugins.
+\item Proficient knowledge of Nix package manager and NixOS Linux distribution,
+      developed custom solution based on it.
+      Familiar with other major Linux distributions
+\item Knowledge of contaners, docker and related technologies, AWS cloud services.
+\end{itemize}
+
+\cvsection{Experience}
+\cvevent{Senior Software Engineer}{Unikie}{Jun 2023 -- Dec 2026}{Remote, Finland}
+\begin{itemize}
+  \item Contributing to Ghaf project
+  \item Support of cross-compilation of nixpkgs packages
+  \item Developed GIVC management software (Rust)
+\end{itemize}
+
+\divider
+
+\cvevent{Nix/Haskell Developer}{MLabs Limited}{Feb 2023 -- Ongoing}{Remote, UK}
+\begin{itemize}
+  \item Manageed build pipelines for custom offchain code.
+  \item Developed and integrate in-house Nix/Haskell tooling.
+  \item Improveed monitoring and alerting system setup.
+\end{itemize}
+
+\divider
+
+\cvevent{Haskell Software Engineer}{MonadFix}{Aug 2021 -- Dec 2022}{Remote, Worldwide}
+(Contract for JusPay -- the biggest India online payment provider)
+\tinyskip
+\begin{itemize}
+  \item Developed components of ``Nau`` -- purescript transpiler
+  \item Maintained huge codebase transpiled by ``Nau`` (~500k lines of code)
+  \item Developed custom GHC plugins
+  \item Contributed fixes and improvements into large-records and record-dot-preprocessor plugins
+  \item Supported Nix-based development environment for 50+ team-mates
+\end{itemize}
+
+\divider
+
+\cvevent{Software \& Build Engineer}{LogicEditor}{2019 --  2022}{Remote, Worldwide}
+(C2C Contract for Macnica Americas, leader company for embedded systems development)
+
+\tinyskip
+\begin{itemize}
+  \item Developed Yocto Linux packages for custom software
+  \item Developed service for embedded linux, to arbitering access to
+        hardware from CLI tools and REST API components. (c++)
+  \item Implemented various other release engineering related automation (dockerization
+        of build process, QA tools)
+  \item Maintained Nix-based development environments for 10+ team-mates
+\end{itemize}
+
+\divider
+\cvevent{Haskell Software Engineer}{CentralApp S.E.}{2019 (Feb-June) }{Remote, Belgium}
+(direct C2C Contract with Belgian startup company)
+
+\tinyskip
+\begin{itemize}
+  \item   Developed parts of core REST services (haskell, servant, opaleye)
+  \item   Optimized build of containers, integrate caching intermediate build
+          products.
+  \item   Formalized and documented database migrations procedures.
+\end{itemize}
+
+\divider
+\cvevent{Haskell Engineer, internship}{Serokell}{2017-2018}{Remote, Worldwide}
+\begin{itemize}
+  \item   Worked on both customer-side code, and code for inner
+          infrastructure. (Junior/mid-level haskell, servant).
+\end{itemize}
+
+\divider
+\cvevent{Software Engineer, C2C Contract}{LogicEditor}{2017--2019}{Remote}
+
+  Developed terminal server, leveraging legacy applications as web
+  based SaaS (including python software to control servers via REST
+  and/or websockets)
+\tinyskip
+\begin{itemize}
+  \item Developed overall project architecture
+  \item Developed backend multiplexing and control server.
+  \item Replaced java websocket offloader with python one, reduce server requirements.
+  \item Developed custom software agent to manage application sessions.
+\end{itemize}
+
+\divider
+\cvevent{Software Engineer}{Asteris, LLC}{2015--2016}{Remote, US}
+\begin{itemize}
+  \item Developed various components of Cisco’s Mantl (https://github.com/mantl)
+  \item Developed storage related (LVM/FS) components of http://converge.aster.is
+  \item Performed pre-release testing of Mantl for AWS and OpenStack platforms.
+\end{itemize}
+
+\divider
+\cvevent{Software Engineer}{SendGrid, Inc}{2013--2015}{Remote, US}
+\begin{itemize}
+  \item Developed agent software for CleverDB project (python).
+  \item Supported packages of cleverdb-agent for major linux distributions.
+  \item Developed varoius other in-house tools and libraries (golang, python, erlang)
+\end{itemize}
+\divider
+
+%% Switch to the right column. This will now automatically move to the second
+%% page if the content is too long.
+\switchcolumn
+
+\cvsection{Objective}
+\begin{quote}
+Looking for permanent or contract remote role of software engineer in project using 
+Haskell or Rust
+\end{quote}
+
+\cvsection{Highlights}
+
+\cvachievement{\faLaptopCode}{From firmware to clouds}{20+ years in software engineering}
+
+\divider
+
+\cvachievement{\faLaptopMedical}{Knowledge how stuff works}{15+ years experience in system administration}
+
+\divider
+
+%%\cvachievement{\faHeartbeat}{Persistence \& Loyalty}{I showed despite the hard moments and my willingness to stay with Yahoo after the acquisition}
+
+%%\divider
+
+\cvsection{Strengths}
+
+\cvtag{Hard-working}
+\cvtag{Problem solver}
+\cvtag{Responsible}
+\cvtag{Team player}
+\cvtag{Initiative}
+\divider\smallskip
+
+%\cvtag{UX}
+%\cvtag{Mobile Devices \& Applications}
+%\cvtag{Product Management \& Marketing}
+
+\cvsection{Languages}
+
+\cvskill{English}{5}
+% \divider
+
+\cvskill{Russian}{5}
+% \divider
+
+\cvskill{Lithuanian}{3.5} %% supports X.5 values.
+
+
+\cvsection{Programming}
+\cvskill{Haskell}{4}
+\cvskill{Rust}{4}
+\cvskill{Python}{5}
+\cvskill{Go}{3.5}
+\cvskill{Ocaml}{4}
+
+\newpage
+\end{paracol}
+
+\end{document}

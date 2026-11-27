@@ -28,6 +28,7 @@ Alexander V. Nikolaev
   (Preferred time: 12:00 - 20:00 UTC)
 * LinkedIn: <https://linkedin.com/in/avnik>
 * GitHub: <https://github.com/avnik>
+* Have EU permanent residence status/work permit
 
 Summary
 -------
@@ -39,7 +40,7 @@ willing to accept responsibility, strong team player, and strong communication s
 Objective
 ---------
 Looking for permanent or contract position (remote, C2C) of software engineer in project leveraging
-Haskell, Rust and NixOS, where I can use my strongest skills, improving products quality.
+Rust, Haskell and NixOS, where I can use my strongest skills, improving products quality.
 
 Relevant skills
 ---------------
@@ -47,23 +48,31 @@ Relevant skills
 * Hardware/software system integration.
 * Linux -- deep knowledge of system management in unix systems.
   - Proficient knowledge of Nix package manager and NixOS Linux distribution,
-    contributing to nixpkgs, develop custom solution based on NixOS.
+    contributing to nixpkgs, developed custom solution based on NixOS.
   - Familiar with other major Linux distributions
-  - Knowledge of DevOps (familiar with Salt and Ansible, Terraform, basic knowlege of others systems).
+  - Knowledge of DevOps (familiar with Ansible, Terraform, basic knowlege of others systems).
   - Embedded linux (Yocto/OE, build automation for xilinx based project).
+
+* Nix/NixOS (12 years of experience)
+    - Proficient packaging various open-source software, knowledge how to
+      deal with proprietary stuff.
+    - Support of cross-compilation packages for customer needs, upstreaming changes.
+    - Maintaining of private tree of packaged custom software.
+    - CI and CD toolchains based on Nix
+    - Familiar with various language-specific packages (i.e. Go, Python, Ruby, Rust, Haskell)
+    - Familiar with remote deploy tools (colmena, deploy-rs)
+
+* Rust (3 year of commercial experience)
+    - Development of command-line tools, parsers, serializers.
+    - Implement client/server systems using gRPC (tonic).
+    - Unit/integration testing.
+    - Contribution to open-source projects
 
 * Haskell (3 year of commercial experience)
     - Development of command-line tools, parsers, serializers.
     - Modern Haskell-based web stacks (Servant, Yesod, WAI).
     - Interaction with RDBMS (beam, opaleye).
     - Knowledge of Stack, Cabal, haskell.nix, and all other related tooling. 
-
-* Nix/NixOS (6 years of experience)
-    - Proficient packaging various open-source software, knowledge how to
-      deal with proprietary stuff.
-    - Maintaining of private tree of packaged custom software.
-    - CI and CD toolchains based on Nix
-    - Familiar with various language-specific packages (i.e. Go, Python, Ruby, Rust, Haskell)
 
 * Python (15 years of experience):
     - WSGI stack.
@@ -72,7 +81,7 @@ Relevant skills
     - SQLAlchemy (custom types, extensions)
 
 * Other programming languages and technologies
-    - Basic knowledge of Ocaml, Rust, PureScript, Go.
+    - Basic knowledge of Ocaml, PureScript, Go.
     - Various MQ brokers (RabbitMQ, Kafka, Amazon SQS)
     - Lua (bindings for C/C++ libraries, and contribution to several open source projects).
     - C++ (4 year of experience, using of STL and  Boost libraries)
@@ -86,26 +95,36 @@ Relevant skills
 * Databases (basic knowledge of both SQL and NoSQL including Redis and Riak)
 * Network protocols: HTTP (including websockets), SMTP, HTTP,
   developing custom protocols based on HTTP (REST/XML-RPC/JSON-RPC).
-  Knowledge of peer-2-peer technologies.
 
 Employment history
 ------------------
 
-### Sep 2020- now MonadFix (Software Engineer, C2C Contract)
+### 2023-2026 Unikie Oy (Senior Software Engineer, Contract role for TII SSRC)
+ * Development of ``Ghaf`` secure operation system (Nix/NixOS)
+ * Development GIVC tooling for ``Ghaf`` (Rust/Tonic)
+ * Maintaining cross-compilation of ``Ghaf`` to NVidia Orin platform.
+ * Optimized ``Ghaf`` image building process by using custom tools.
+
+### 2022-2026 MLabs, inc (Software Engineer)
+ * Development of Cardano.nix and SPO-anywhere.
+ * Support devops team.
+
+### 2020-2022 MonadFix (Software Engineer, Contract work for JusPay -- biggest India payment provider)
  * Various Haskell development (develop components of ``Nau`` -- purescript-to-haskell transpiler)
+ * Maintained huge codebase transpiled by ``Nau`` (~500k lines of code)
  * Developed custom GHC plugins
  * Contribute fixes and improvements into large-records and record-dot-preprocessor plugins
- * Supported Nix-based development environment
+ * Supported Nix-based development environment for 50+ team-mates
 
-### 2019-2022 Macnica Americas/LogicEditor (Software Engineer, C2C Contract)
+### 2019-2022 LogicEditor (Software Engineer, C2C Contract for Macnica Americas, leader company for embedded systems development)
  * Developed Yocto Linux packages for custom software
  * Developed service for embedded linux, to arbitering access to hardware from
    CLI tools and REST API components. (c++)
  * Various other release engineering related automation (dockerization of build process,
    QA tools)
- * Maintaining Nix-based development environments
+ * Maintaining Nix-based development environments for 10+ team-mates
 
-### 2019 (Feb-June) CentralApp S.E. (Software Engineer, C2C Contract)
+### 2019 (Feb-June) CentralApp S.E. (Software Engineer, direct C2C Contract with Belgian startup company)
  * Developed parts of core REST services (haskell, servant, opaleye)
  * Optimized build of containers, integrate caching intermediate build products.
  * Formalized and documented database migrations procedures.
@@ -118,56 +137,13 @@ Employment history
  * Worked on both customer-side code, and code for inner infrastructure.
    (Junior/mid-level haskell, servant).
 
-### 2015-2016 Asteris, LLC (Software Engineer, C2C contract)
+### 2015-2016 Asteris, LLC (Software Engineer, C2C contract for Cisco Systems)
  * Developed various components of Cisco's Mantl (<https://github.com/mantl/mantl>)
  * Developed storage related (LVM/FS) components of <http://converge.aster.is>
  * Performed pre-release testing of Mantl for AWS and OpenStack platforms.
 
-### 2013-2015 SendGrid, Inc: (Software Engineer, C2C contract)
- * Developed agent software for CleverDB project (python). 
-   Also supported packages of `cleverdb-agent` for major linux distributions.
- * Varoius other in-house tools and libraries (golang, python, erlang)
+Full employment history available on LinkedIn or by-request.
 
-### 2011-2012 LogicEditor (Software Engineer, C2C contract)
- *  Developed various enchancement for Lua infrastructure, and binding for
-    Lua to third party libraries (most of this activity open sourced, and 
-    visible via my github profile)
-
-### 2010-2011 IT Infrastructure (Embedded Software Engineer, C2C contract)
- * Was hired to work fulltime on OpenInkpot project (worked on system components and applications)
- * developed various plugins for CoolReader application on LBook e-ink readers
-
-### 2008-2023 Victoria Nova, UAB (Software Engineer, CTO, owner)
- * Various web development (python, django, pyramid, tornado) for customers,  including
-   realtime web applications.
-
-### 2007-2008 DIP Studija (Software Engineer, C2C contract)
-
-  * Developed prototype of custom video hosting for in-house usage (storage and server parts)
-    (python, twisted)
-  * Developed various custom web crawlers.
-
-### 2007 ArcusNovus (Software Engineer, C2C contract)
-
-  * Development of driver for USB adapter of sattelite receiver (both userspace and linux kernel)
-
-### 2004-2007 Jet Infosystems (QA Software Engineer)
-
-  * Developed system for automatically regression testing of complex software system.
-  * Administrated farm of servers for QA (Solaris and Linux)
-
-### 2002-2004 AltLinux (Software Developer) 
-
-  * Prototyping automated build and test environment which led to 3 times 
-    shortening build/test/improve cycle.
-  * Developed several components for configuration management system
-    for firewall appliance (C++)
-
-### 2000-2002 TransSoftMedia (Software Developer)
-
- * System integration for videoconferences and IP-phone appliances 
-   pre-production prototypes (C++,perl).
-   
 ## Spoken languages
   * English (fluent)
   * Lithuanian (basic proficiency)
