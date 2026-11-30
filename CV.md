@@ -18,6 +18,7 @@ geometry:
 header-includes:
 - \usepackage{fvextra}
 - \usepackage{enumitem}
+- \usepackage{needspace}
 - \setlist[itemize]{left=0pt}
 ---
 
@@ -33,108 +34,159 @@ Alexander V. Nikolaev
 Summary
 -------
 
-Experienced software engineer, with 20-years experience in software development, 17-years experience
-in system administration and have strong problem solving skills, initiative,
-willing to accept responsibility, strong team player, and strong communication skills.
+Software engineer with 20 years of experience in software development and 17 years of experience in system administration.
 
-Objective
----------
-Looking for permanent or contract position (remote, C2C) of software engineer in project leveraging
-Rust, Haskell and NixOS, where I can use my strongest skills, improving products quality.
+Experienced in Linux systems engineering, software development, infrastructure automation, and CI/CD. Strong programming background in Python, Rust, and Haskell, with experience building reliable systems and supporting engineering teams.
+
+Seeking a software engineering role where I can apply my broad technical experience to build and improve useful, dependable software.
 
 Relevant skills
 ---------------
 
-* Hardware/software system integration.
-* Linux -- deep knowledge of system management in unix systems.
-  - Proficient knowledge of Nix package manager and NixOS Linux distribution,
-    contributing to nixpkgs, developed custom solution based on NixOS.
-  - Familiar with other major Linux distributions
-  - Knowledge of DevOps (familiar with Ansible, Terraform, basic knowlege of others systems).
-  - Embedded linux (Yocto/OE, build automation for xilinx based project).
+```{=latex}
+\Needspace{8\baselineskip}
+```
 
-* Nix/NixOS (12 years of experience)
-    - Proficient packaging various open-source software, knowledge how to
-      deal with proprietary stuff.
-    - Support of cross-compilation packages for customer needs, upstreaming changes.
-    - Maintaining of private tree of packaged custom software.
-    - CI and CD toolchains based on Nix
-    - Familiar with various language-specific packages (i.e. Go, Python, Ruby, Rust, Haskell)
-    - Familiar with remote deploy tools (colmena, deploy-rs)
+### Linux
 
-* Rust (3 year of commercial experience)
-    - Development of command-line tools, parsers, serializers.
-    - Implement client/server systems using gRPC (tonic).
-    - Unit/integration testing.
-    - Contribution to open-source projects
+- Deep knowledge of system management in Unix systems.
+- Proficient knowledge of Nix package manager and NixOS Linux distribution, contributing to nixpkgs, and developing custom solutions based on NixOS.
+- Familiarity with other major Linux distributions (Debian, CentOS).
+- DevOps experience with Ansible and Terraform, and basic knowledge of other systems.
+- Embedded Linux (Yocto/OE, build automation for Xilinx-based projects).
 
-* Haskell (3 year of commercial experience)
-    - Development of command-line tools, parsers, serializers.
-    - Modern Haskell-based web stacks (Servant, Yesod, WAI).
-    - Interaction with RDBMS (beam, opaleye).
-    - Knowledge of Stack, Cabal, haskell.nix, and all other related tooling. 
+```{=latex}
+\Needspace{13\baselineskip}
+```
 
-* Python (15 years of experience):
-    - WSGI stack.
-    - Web frameworks (Pyramid, Flask, Tornado)
-    - Twisted, asyncio, gevent (asynchronous servers, clients and process dispatchers)
-    - SQLAlchemy (custom types, extensions)
+### Nix/NixOS (12 years of experience)
 
-* Other programming languages and technologies
-    - Basic knowledge of Ocaml, PureScript, Go.
-    - Various MQ brokers (RabbitMQ, Kafka, Amazon SQS)
-    - Lua (bindings for C/C++ libraries, and contribution to several open source projects).
-    - C++ (4 year of experience, using of STL and  Boost libraries)
-    - shell scripting, development related to system management.
+- Proficient in packaging various open-source software and handling proprietary software.
+- Supported cross-compilation packages for customer needs and upstreamed changes.
+- Maintained a private tree of custom packages.
+- Built CI/CD toolchains based on Nix.
+- Worked with language-specific packages for Go, Python, Ruby, Rust, and Haskell.
+- Used remote deployment tools, including Colmena and deploy-rs.
 
-  Can read/understand code in most of modern imperative and functional 
-  languages.
+```{=latex}
+\Needspace{9\baselineskip}
+```
 
-* Knowledge of AWS cloud services, experience with Dynamo DB and SQS. (Also with EC2 as devops)
-* Proficiency with docker, and related tools.
-* Databases (basic knowledge of both SQL and NoSQL including Redis and Riak)
-* Network protocols: HTTP (including websockets), SMTP, HTTP,
-  developing custom protocols based on HTTP (REST/XML-RPC/JSON-RPC).
+### Rust (3 years of commercial experience)
 
-Employment history
-------------------
+- Developed command-line tools, parsers, and serializers.
+- Implemented client/server systems using gRPC (Tonic).
+- Wrote unit and integration tests.
+- Contributed to open-source projects.
+
+```{=latex}
+\Needspace{9\baselineskip}
+```
+
+### Haskell (3 years of commercial experience)
+
+- Developed command-line tools, parsers, and serializers.
+- Used modern Haskell web stacks (Servant, Yesod, WAI).
+- Worked with relational databases using Beam and Opaleye.
+- Used Stack, Cabal, haskell.nix, and related tooling.
+
+```{=latex}
+\Needspace{9\baselineskip}
+```
+
+### Python (15 years of experience)
+
+- Worked with WSGI.
+- Used web frameworks including Pyramid, Flask, and Tornado.
+- Used Twisted, asyncio, and gevent for asynchronous servers, clients, and process dispatchers.
+- Worked with SQLAlchemy, including custom types and extensions.
+
+```{=latex}
+\Needspace{11\baselineskip}
+```
+
+### Other languages and technologies
+
+- Basic knowledge of OCaml, PureScript, and Go.
+- Worked with message brokers including RabbitMQ, Kafka, and Amazon SQS.
+- Developed Lua bindings for C/C++ libraries and contributed to open-source projects.
+- Used C++ with the STL and Boost libraries (4 years of experience).
+- Wrote shell scripts for system administration.
+- Can read and understand code in most modern imperative and functional languages.
+
+```{=latex}
+\Needspace{5\baselineskip}
+```
+
+### Cloud services
+
+- Knowledge of AWS services, including DynamoDB, SQS, and EC2 for DevOps.
+
+```{=latex}
+\Needspace{4\baselineskip}
+```
+
+### Containers
+
+- Proficient with Docker and related tools.
+
+```{=latex}
+\Needspace{5\baselineskip}
+```
+
+### Databases
+
+- Basic knowledge of SQL and NoSQL databases, including Redis and Riak.
+
+```{=latex}
+\Needspace{6\baselineskip}
+```
+
+### Network protocols
+
+- HTTP, including WebSockets, and SMTP.
+- Developed custom protocols based on HTTP, including REST, XML-RPC, and JSON-RPC.
+
+Selected relevant employment history (2015-present)
+---------------------------------------------------
+
+Earlier experience available on LinkedIn or upon request.
 
 ### 2023-2026 Unikie Oy (Senior Software Engineer, Contract role for TII SSRC)
- * Development of ``Ghaf`` secure operation system (Nix/NixOS)
- * Development GIVC tooling for ``Ghaf`` (Rust/Tonic)
- * Maintaining cross-compilation of ``Ghaf`` to NVidia Orin platform.
- * Optimized ``Ghaf`` image building process by using custom tools.
+ * Contributed to the development of ``Ghaf``, a secure operating system (Nix/NixOS).
+ * Developed GIVC tooling for ``Ghaf`` (Rust/Tonic).
+ * Maintained cross-compilation of ``Ghaf`` for the NVIDIA Orin platform.
+ * Optimized the ``Ghaf`` image-building process using custom tools (4x times).
 
 ### 2022-2026 MLabs, inc (Software Engineer)
- * Development of Cardano.nix and SPO-anywhere.
- * Support devops team.
+ * Developed Cardano.nix and SPO-anywhere.
+ * Contributed to Nix-based infrastructure and tooling for Cardano-related software.
+ * Supported DevOps activities and development infrastructure.
 
 ### 2020-2022 MonadFix (Software Engineer, Contract work for JusPay -- biggest India payment provider)
- * Various Haskell development (develop components of ``Nau`` -- purescript-to-haskell transpiler)
- * Maintained huge codebase transpiled by ``Nau`` (~500k lines of code)
- * Developed custom GHC plugins
- * Contribute fixes and improvements into large-records and record-dot-preprocessor plugins
- * Supported Nix-based development environment for 50+ team-mates
+ * Developed Haskell components for ``Nau``, a PureScript-to-Haskell transpiler.
+ * Maintained a codebase of approximately 500,000 lines transpiled by ``Nau``.
+ * Developed custom GHC plugins.
+ * Contributed fixes and improvements to the large-records and record-dot-preprocessor plugins.
+ * Supported a Nix-based development environment for more than 50 teammates.
 
 ### 2019-2022 LogicEditor (Software Engineer, C2C Contract for Macnica Americas, leader company for embedded systems development)
- * Developed Yocto Linux packages for custom software
- * Developed service for embedded linux, to arbitering access to hardware from
-   CLI tools and REST API components. (c++)
- * Various other release engineering related automation (dockerization of build process,
-   QA tools)
- * Maintaining Nix-based development environments for 10+ team-mates
+ * Developed Yocto Linux packages for custom software.
+ * Developed a C++ service that arbitrated hardware access for CLI tools and REST API components.
+ * Developed release-engineering automation, including containerization of the build process and QA tools.
+ * Maintained Nix-based development environments for more than 10 teammates.
 
 ### 2019 (Feb-June) CentralApp S.E. (Software Engineer, direct C2C Contract with Belgian startup company)
- * Developed parts of core REST services (haskell, servant, opaleye)
- * Optimized build of containers, integrate caching intermediate build products.
- * Formalized and documented database migrations procedures.
+ * Developed parts of core REST services (Haskell, Servant, Opaleye).
+ * Optimized container builds by integrating caching for intermediate build products.
+ * Formalized and documented database migration procedures.
 
 ### 2017-2019 LogicEditor (Software Engineer, C2C Contract)
- * Developed terminal server, leveraging legacy applications as web based SaaS
-   (including python software to control servers via REST and/or websockets)
+ * Developed a terminal server that exposed legacy applications as web-based SaaS.
+ * Developed Python software to control servers via REST and WebSockets.
 
 ### 2017-2018 Serokell (internship)
- * Worked on both customer-side code, and code for inner infrastructure.
+ * Worked on both customer-side code and code for internal infrastructure.
    (Junior/mid-level haskell, servant).
 
 ### 2015-2016 Asteris, LLC (Software Engineer, C2C contract for Cisco Systems)
@@ -142,7 +194,7 @@ Employment history
  * Developed storage related (LVM/FS) components of <http://converge.aster.is>
  * Performed pre-release testing of Mantl for AWS and OpenStack platforms.
 
-Full employment history available on LinkedIn or by-request.
+Additional employment history available on LinkedIn or upon request.
 
 ## Spoken languages
   * English (fluent)
@@ -152,7 +204,7 @@ Full employment history available on LinkedIn or by-request.
 ## Professional interests
   * NixOS linux distribution
   * Functional programming languages
-  * Compilers and code generations
+  * Compilers and code generation
 
 ## Notes
   * Have EU permanent residence status/work permit, can work as staff member (remote) or as independent 
