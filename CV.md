@@ -111,32 +111,10 @@ Relevant skills
 - Worked with message brokers including RabbitMQ, Kafka, and Amazon SQS.
 - Developed Lua bindings for C/C++ libraries and contributed to open-source projects.
 - Used C++ with the STL and Boost libraries (4 years of experience).
-- Wrote shell scripts for system administration.
-- Can read and understand code in most modern imperative and functional languages.
-
-```{=latex}
-\Needspace{5\baselineskip}
-```
-
-### Cloud services
-
+- Shell scripting for system administration, build automation, and tooling.
 - Knowledge of AWS services, including DynamoDB, SQS, and EC2 for DevOps.
-
-```{=latex}
-\Needspace{4\baselineskip}
-```
-
-### Containers
-
 - Proficient with Docker and related tools.
-
-```{=latex}
-\Needspace{5\baselineskip}
-```
-
-### Databases
-
-- Basic knowledge of SQL and NoSQL databases, including Redis and Riak.
+- Basic knowledge of SQL and NoSQL databases, including Postgres, Redis and Riak.
 
 ```{=latex}
 \Needspace{6\baselineskip}
@@ -163,14 +141,14 @@ Earlier experience available on LinkedIn or upon request.
  * Contributed to Nix-based infrastructure and tooling for Cardano-related software.
  * Supported DevOps activities and development infrastructure.
 
-### 2020-2022 MonadFix (Software Engineer, Contract work for JusPay -- biggest India payment provider)
+### 2020-2022 MonadFix (Software Engineer, Contract work for JusPay)
  * Developed Haskell components for ``Nau``, a PureScript-to-Haskell transpiler.
  * Maintained a codebase of approximately 500,000 lines transpiled by ``Nau``.
  * Developed custom GHC plugins.
  * Contributed fixes and improvements to the large-records and record-dot-preprocessor plugins.
  * Supported a Nix-based development environment for more than 50 teammates.
 
-### 2019-2022 LogicEditor (Software Engineer, C2C Contract for Macnica Americas, leader company for embedded systems development)
+### 2019-2022 LogicEditor (Software Engineer, C2C Contract for Macnica Americas)
  * Developed Yocto Linux packages for custom software.
  * Developed a C++ service that arbitrated hardware access for CLI tools and REST API components.
  * Developed release-engineering automation, including containerization of the build process and QA tools.
