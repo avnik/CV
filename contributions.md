@@ -2,6 +2,10 @@
 
 A collection of links to my contributions to various projects. I created this page after recruiters asked me to collect my portfolio in one place. Most entries are in reverse chronological order, with older projects at the end.
 
+## Cellar
+
+- <https://github.com/avnik/cellar> -- My pet project in Rust, simple Docker-style CLI manager for Wine prefixes.
+
 ## Ghaf (Unikie and TII/SSRC)
 
 - <https://github.com/tiiuae/ghaf/commits?author=avnik> — Contributed to Ghaf development and cross-compilation support as part of the project team. Most of my changes were upstreamed; see the NixOS section below.
